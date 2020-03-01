@@ -1,6 +1,9 @@
 1. Find the page where you want to add a link to a new page (example http://switchcalc.com/want.html)
+
 2. Right click on the page and select "Save as.." to save the html
+
 3. Open the html file in a text editor
+
 4. Find the button you want to change. For example, in:
 
 ```    <a href="javascript:location.replace('break.html')" class="btn a" tabindex="2">I want a break</a>
