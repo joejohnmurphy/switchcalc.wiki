@@ -6,11 +6,12 @@
 
 4. Find the button you want to change. For example, in:
 
-```    <a href="javascript:location.replace('break.html')" class="btn a" tabindex="2">I want a break</a>
+``` 
+    <a href="javascript:location.replace('break.html')" class="btn a" tabindex="2">I want a break</a>
     <div class="btn b eat" tabindex="3">I want to eat</div>
     <div class="btn c drink" tabindex="4">I want a drink</div>
     <div class="btn d listen" tabindex="5">I want to listen to music</div>
-   	<div class="btn e watch" tabindex="6">I want to watch something</div>
+    <div class="btn e watch" tabindex="6">I want to watch something</div>
 ```
 
 you have a link to the "break" page, followed by several buttons that say "I want to eat" etc.  Let's say you want to change "I want to watch something" from just a button that says something to a link to a new page.  Copy the code for the "break" section, and replace the code for the "I want to watch something" section with that, giving the new page a unique name like "watch" (update the `btn` and `tabindex` values as appropriate):
